@@ -1,0 +1,8 @@
+---
+
+id: Duchess                      # The mod's id. This should not change over the lifetime of the mod.
+name: "Duchess Commander"               # The mod's name. This is looked up in the language string yaml configuration.
+author: "Akblabla"
+description: "A commander from the Frivolous Rivalries modded campaign." # The mod's description. This is looked up in the language string yaml configuration.
+overwritesPalette: false
+...
